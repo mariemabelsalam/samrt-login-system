@@ -20,5 +20,3 @@ A simple login & signup system built with *HTML, CSS, JavaScript, and LocalStora
 - CSS3 / Bootstrap  
 - JavaScript (ES6)  
 - LocalStorage  
-
-## 📂 Project Structure
