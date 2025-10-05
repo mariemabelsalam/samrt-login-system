@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>signup</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/signup.css">
+</head>
+
+<body>
+
+
+    <main>
+        <section class="my-5">
+            <div class="container">
+                <div class="content p-4 m-auto text-center">
+                    <h1 class="color-info mb-0">Smart Login System</h1>
+                    <div class="inputs">
+                        <div>
+                            <label for="name" class="form-label"></label>
+                            <input type="text" autocomplete="off" class="form-control" id="name"
+                                placeholder="Enter Your Name" oninput="validation(this , nameMsg)">
+                            <p id="nameMsg" class="text-danger fw-bold mb-0 text-start mt-1 d-none">
+                                Name must be 3 to 20 English letters only
+                            </p>
+                        </div>
+                        <div>
+                            <label for="email" class="form-label"></label>
+                            <input type="email" autocomplete="off" class="form-control" id="email"
+                                placeholder="Enter Your Email" oninput="validation(this,emailMsg)">
+                            <p id="emailMsg" class="text-danger fw-bold mb-0 text-start mt-1 d-none">
+                                Invalid email format.
+                            </p>
+                        </div>
+                        <div>
+                            <label for="password" class="form-label"></label>
+                            <input type="password" autocomplete="off" class="form-control" id="password"
+                                placeholder="Enter Your Password" oninput="validation(this,passwordMsg)">
+                            <p id="passwordMsg" class="text-danger fw-bold mb-0 text-start mt-1 d-none">
+                                Password must be at least 6 characters
+                            </p>
+                        </div>
+                        <p class="text-danger fw-bold pt-2 text-center" id="all"></p>
+                        <p class="text-success fw-bold text-center" id="done"></p>
+                        <div>
+                            <button class="color-info rounded-2 w-100" id="signup">Sign UP</button>
+                        </div>
+                    </div>
+                    <p class="text-white mt-1">
+                        Don’t have an account?
+                        <a href="index.html" class="text-white"> Signin</a>
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/signup.js"></script>
+</body>
+
+</html>

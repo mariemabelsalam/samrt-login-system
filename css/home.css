@@ -1,0 +1,25 @@
+
+body {
+  background-color: #24353f;
+  font-family: "Titillium Web", sans-serif;
+}
+button{
+    border: 1px solid #FFC107;
+    background-color: transparent;
+    padding: 8px 12px;
+    transition: all .6s;
+}
+button:hover{
+    background-color: #FFC107;
+}
+nav {
+    
+    box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+}
+main .content {
+  width: 65%;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.7);
+}
+main .content h2{
+  color: rgb(23, 162, 184);
+}
